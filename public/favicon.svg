@@ -1,0 +1,5 @@
+<!-- simple music note icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect fill="none" width="64" height="64"></rect>
+  <path d="M46 6v32a8 8 0 1 1-4-6.928V14l-20 5v21a8 8 0 1 1-4-6.928V11a2 2 0 0 1 1.54-1.94l22-5A2 2 0 0 1 46 6z" fill="#1F2937"></path>
+</svg>
